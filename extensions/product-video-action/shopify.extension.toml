@@ -1,0 +1,14 @@
+api_version = "2026-04"
+
+[[extensions]]
+name = "Animate Product Photo (aiboom)"
+handle = "product-video-action"
+type = "ui_extension"
+
+[[extensions.targeting]]
+module = "./src/ActionExtension.jsx"
+target = "admin.product-details.action.render"
+
+[extensions.capabilities]
+api_access = true
+network_access = true

@@ -1,0 +1,10 @@
+{
+  "name": "product-video-action",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "@shopify/ui-extensions": "2026.4.0",
+    "preact": "^10.25.4"
+  }
+}

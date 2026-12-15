@@ -1,0 +1,34 @@
+# Shopify CLI App Configuration — aiboom Product Video Ads
+# Fill client_id and application_url via `shopify app config link` before deploying.
+
+name = "aiboom Product Video Ads"
+client_id = "REPLACE_WITH_SHOPIFY_PARTNER_CLIENT_ID"
+application_url = "https://shopify.aiboom.ai"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+include_config_on_deploy = true
+
+[access_scopes]
+scopes = "read_products,write_products,write_files"
+
+[auth]
+redirect_urls = [
+  "https://shopify.aiboom.ai/auth/callback",
+  "https://shopify.aiboom.ai/api/auth/callback"
+]
+
+[webhooks]
+api_version = "2026-04"
+
+  [[webhooks.subscriptions]]
+  compliance_topics = [ "customers/data_request", "customers/redact", "shop/redact" ]
+  uri = "/webhooks/compliance"
+
+  [[webhooks.subscriptions]]
+  topics = [ "app/uninstalled" ]
+  uri = "/webhooks/app-uninstalled"
+
+[pos]
+embedded = false

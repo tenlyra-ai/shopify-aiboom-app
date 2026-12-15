@@ -1,0 +1,19 @@
+{
+  "name": "shopify-aiboom-app",
+  "version": "1.0.0",
+  "description": "Shopify App Store Product-to-Video Blueprint, Admin Action Extension & Backend Server — turn any Shopify product photo into a short AI video ad via aiboom MCP.",
+  "type": "module",
+  "main": "src/aiboomClient.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.mjs"
+  },
+  "optionalDependencies": {
+    "pg": "^8.13.1"
+  },
+  "license": "MIT",
+  "homepage": "https://aiboom.ai"
+}
