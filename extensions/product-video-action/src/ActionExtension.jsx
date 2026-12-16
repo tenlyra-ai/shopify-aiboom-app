@@ -3,11 +3,11 @@ import { render } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
 
 const PRESET_OPTIONS = [
-  { label: 'Vivix W1.2 · 5s 720p + Photo (Web Club ref $0.10)', value: 'vivix_720p_5s' },
-  { label: 'Vivix W1.2 · 5s 1080p + Photo (Web Club ref $0.16)', value: 'vivix_1080p_5s' },
-  { label: 'Kling 4.5 Preview · 3s 480p (Web Club ref $0.18)', value: 'kling45_480p_3s' },
-  { label: 'Kling 4.5 Preview · 5s 480p (Web Club ref $0.29)', value: 'kling45_480p_5s' },
-  { label: 'HappyWan · 5s 720p (Web Club ref $0.60)', value: 'happywan_720p_5s' },
+  { label: 'Vivix W1.2 · 5s 720p + Photo (Web Club ref $0.11)', value: 'vivix_720p_5s' },
+  { label: 'Vivix W1.2 · 5s 1080p + Photo (Web Club ref $0.18)', value: 'vivix_1080p_5s' },
+  { label: 'Kling 4.5 Preview · 3s 480p (Web Club ref $0.20)', value: 'kling45_480p_3s' },
+  { label: 'Kling 4.5 Preview · 5s 480p (Web Club ref $0.33)', value: 'kling45_480p_5s' },
+  { label: 'HappyWan · 5s 720p (Web Club ref $0.68)', value: 'happywan_720p_5s' },
 ];
 
 const STYLE_OPTIONS = [

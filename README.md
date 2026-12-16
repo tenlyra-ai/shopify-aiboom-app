@@ -6,13 +6,13 @@ Turn any Shopify product photo into a short TikTok / Instagram Reels / Storefron
 
 | Preset | Model & Spec | Web Club Ref (`aiboom.ai/prices.json`) | Web PAYG Ref |
 |---|---|---|---|
-| **Fast Product Loop** | **Vivix W1.2** · 5s 720p + Product Photo | `$0.10` (`$0.096`) | `$0.176` |
-| **Full HD Product Ad** | **Vivix W1.2** · 5s 1080p + Product Photo | `$0.16` (`$0.156`) | `$0.29` |
-| **Kling Quick Hook** | **Kling 4.5 Preview** · 3s 480p | `$0.18` (`$0.176`) | `$0.32` |
-| **Kling Commercial** | **Kling 4.5 Preview** · 5s 480p | `$0.29` (`$0.294`) | `$0.54` |
-| **Cinema Showcase** | **HappyWan** · 5s 720p | `$0.60` | `$1.10` |
+| **Fast Product Loop** | **Vivix W1.2** · 5s 720p + Product Photo | `$0.11` (`$0.108`) | `$0.176` |
+| **Full HD Product Ad** | **Vivix W1.2** · 5s 1080p + Product Photo | `$0.18` (`$0.176`) | `$0.29` |
+| **Kling Quick Hook** | **Kling 4.5 Preview** · 3s 480p | `$0.20` (`$0.198`) | `$0.32` |
+| **Kling Commercial** | **Kling 4.5 Preview** · 5s 480p | `$0.33` (`$0.331`) | `$0.54` |
+| **Cinema Showcase** | **HappyWan** · 5s 720p | `$0.68` | `$1.10` |
 
-> **Billing transparency:** MCP calls (`source: 'mcp'`) charge the merchant's aiboom credit balance. The Admin Action enforces a **two-step confirmation**: click **1. Preview Exact Quote** to display `quote.credits` before **2. Confirm & Generate** activates. Web Wholesale Club USD prices (`$9/mo`, `API × 1.20`) apply on [aiboom.ai](https://aiboom.ai/?utm_source=shopify&utm_medium=app).
+> **Billing transparency:** MCP calls (`source: 'mcp'`) charge the merchant's aiboom credit balance. The Admin Action enforces a **two-step confirmation**: click **1. Preview Exact Quote** to display `quote.credits` before **2. Confirm & Generate** activates. Web Wholesale Club USD prices (`$9/mo`, 60–80% off retail) apply on [aiboom.ai](https://aiboom.ai/?utm_source=shopify&utm_medium=app).
 
 ## End-to-End Architecture (Implemented in `extensions/` + `src/`)
 
